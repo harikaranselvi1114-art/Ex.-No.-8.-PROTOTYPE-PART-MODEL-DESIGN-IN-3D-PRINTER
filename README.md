@@ -47,8 +47,12 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="1068" height="645" alt="WhatsApp Image 2026-12-07 at 4 11 16 PM" src="https://github.com/user-attachments/assets/ba30501c-650b-4598-8627-b9e5f1ac0107" />
+
+
+
+### Name: harikaran s
+### Register Number: 26019036
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
